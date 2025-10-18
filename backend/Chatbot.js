@@ -10,6 +10,7 @@ const { connectDB } = require("./config/db");
 const ChatHistory = require("./models/ChatHistory");
 
 dotenv.config();
+console.log("Gemini API Key:", process.env.GEMINI_API_KEY ? "Loaded ✅" : "❌ Not Loaded");
 
 connectDB();
 
